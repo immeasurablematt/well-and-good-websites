@@ -3,7 +3,7 @@
 Status: active
 Branch: codex/dashboard-time-trends
 Pull request: https://github.com/immeasurablematt/well-and-good-websites/pull/83
-Updated: 2026-11-14 20:23 EST by Codex on Mac
+Updated: 2026-11-14 20:27 EST by Codex on Mac
 
 ## Goal
 Show how the existing private performance dashboard values change over time while preserving its three views, layout, identity and reviewed source evidence.
@@ -28,6 +28,8 @@ Review the pull request for the chart templates and the updated dashboard build 
 - Completed the November 14 private refresh. Reconciled the source windows and dated breakdowns, ran all 13 dashboard tests, checked all nine tab and period combinations and source inspection, and opened the verified preview on its usual local address. The earlier report is saved as performance-before-refresh-20261114 beside the private backup.
 - Updated the dashboard build command for the current analytics plugin directory layout, retaining compatibility with the earlier layout.
 
+- Published the verified private dashboard to the owner-only here.now site at Matthew's request. The hosted file matched the local export and a signed-out request returned HTTP 401. Future weekly refreshes use the same site. Its publication record is saved in the durable private backup.
+
 ## Waiting on Matthew
 - Nothing for the completed data refresh. The public-safe template changes remain in the existing draft pull request for review.
 
@@ -37,4 +39,4 @@ Review the pull request for the chart templates and the updated dashboard build 
 - The live preview remains http://127.0.0.1:4187/?view=1&tab=traffic and requires the Mac's local server. Do not start a competing server.
 - Private files and receipts remain outside Git. The durable private backup is in the existing Codex visualization folder under performance-backup; the prior version is its sibling performance-before-time-trends-20261101.
 - The November 2 refresh is complete. Private receipts and assembly/collection scripts are in private/performance/raw/2026-11-02; dated category receipts are in raw/2026-11-02-chart-history. The latest successful snapshot is also in the durable private backup. Future refreshes advance each source independently and must never reuse old bounce rates for newer traffic dates.
-- Only the existing refresh schedule changed. No public website, tracking, account, access or hosting changes were made. Do not upload private analytics or merge main without explicit authorization.
+- Update only the existing owner-only here.now site for dashboard refreshes. Keep private analytics out of Git.
