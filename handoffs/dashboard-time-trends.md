@@ -3,13 +3,13 @@
 Status: active
 Branch: codex/dashboard-time-trends
 Pull request: https://github.com/immeasurablematt/well-and-good-websites/pull/83
-Updated: 2026-11-02 14:52 EST by Codex on Mac
+Updated: 2026-11-14 20:23 EST by Codex on Mac
 
 ## Goal
 Show how the existing private performance dashboard values change over time while preserving its three views, layout, identity and reviewed source evidence.
 
 ## Next step
-Review the pull request for the public-safe chart templates. The private local dashboard already uses the verified build. Do not merge main without Matthew's authorization.
+Review the pull request for the chart templates and the updated dashboard build command. The private local dashboard already uses the verified build. Do not merge main without Matthew's authorization.
 
 ## Done so far
 - Changed five traffic breakdown charts to daily page-view series for Week and Month, and monthly series for All time. Categories rank inside the selected dates.
@@ -25,11 +25,14 @@ Review the pull request for the public-safe chart templates. The private local d
 - Rebuilt and verified all three periods on all three tabs, source inspection, narrow-screen rendering and live presentation preservation. The existing preview and portable HTML are refreshed; the prior successful backup is preserved in the visualization folder under performance-before-refresh-20261102.
 - Updated the existing automation refresh-growth-dashboard-monthly to weekly, Mondays at 09:00 America/Toronto. Kept the same automation ID and local execution. The Mac and Codex must be available. Updated the runbook and replaced fixed traffic date captions with source-driven dates.
 
+- Completed the November 14 private refresh. Reconciled the source windows and dated breakdowns, ran all 13 dashboard tests, checked all nine tab and period combinations and source inspection, and opened the verified preview on its usual local address. The earlier report is saved as performance-before-refresh-20261114 beside the private backup.
+- Updated the dashboard build command for the current analytics plugin directory layout, retaining compatibility with the earlier layout.
+
 ## Waiting on Matthew
 - Nothing for the completed data refresh. The public-safe template changes remain in the existing draft pull request for review.
 
 ## Notes for the next tool
-- Work lives in the isolated checkout /private/tmp/wgg-performance-refresh-20261101. Do not disturb the unrelated changes in the canonical checkout.
+- The most recent refresh used the isolated checkout /private/tmp/wgg-performance-refresh-20261114. If temporary files expire, restore the branch and the durable private backup into a fresh checkout. Do not disturb the unrelated changes in the canonical checkout.
 - Read reporting/performance/README.md for the dated history contract and collection recipe. Preserve component IDs, user presentation and source boundaries.
 - The live preview remains http://127.0.0.1:4187/?view=1&tab=traffic and requires the Mac's local server. Do not start a competing server.
 - Private files and receipts remain outside Git. The durable private backup is in the existing Codex visualization folder under performance-backup; the prior version is its sibling performance-before-time-trends-20261101.
