@@ -3,7 +3,7 @@
 Status: active
 Branch: codex/dashboard-time-trends
 Pull request: https://github.com/immeasurablematt/well-and-good-websites/pull/83
-Updated: 2026-11-14 20:27 EST by Codex on Mac
+Updated: 2026-11-16 09:10 EST by Codex on Mac
 
 ## Goal
 Show how the existing private performance dashboard values change over time while preserving its three views, layout, identity and reviewed source evidence.
@@ -29,6 +29,9 @@ Review the pull request for the chart templates and the updated dashboard build 
 - Updated the dashboard build command for the current analytics plugin directory layout, retaining compatibility with the earlier layout.
 
 - Published the verified private dashboard to the owner-only here.now site at Matthew's request. The hosted file matched the local export and a signed-out request returned HTTP 401. Future weekly refreshes use the same site. Its publication record is saved in the durable private backup.
+
+- Completed the November 16 weekly refresh using the same reviewed templates and private artifact. Reconciled the dated source requests and retained history, passed all 13 focused tests, and verified all nine tab/period combinations, source inspection, narrow rendering and the portable export. The existing local preview serves the new saved snapshot.
+- Updated the existing owner-only here.now report. Authenticated readback matches the export and anonymous requests remain gated. The verified publication record is in the durable private backup. Archived the previous successful report as performance-before-refresh-20261116 beside that backup. Private analytics and source receipts remain outside Git.
 
 ## Waiting on Matthew
 - Nothing for the completed data refresh. The public-safe template changes remain in the existing draft pull request for review.
