@@ -1,0 +1,23 @@
+# Business profile verification tag
+
+Status: active
+Branch: codex/business-profile-verification
+Pull request: none yet
+Updated: 2026-12-12 11:36 EST by Codex on Mac
+
+## Goal
+Place the requested business profile verification tag in the public homepage head without changing any other output.
+
+## Next step
+Review the Vercel preview of this isolated change, then release through its pull request and check the raw HTML served by the public homepage.
+
+## Done so far
+- Matched the repository and canonical homepage.
+- Added the requested tag to the production builder on the homepage only.
+- Production build, route validation, and all 24 JavaScript tests passed. The generated output differs only by the exact tag in the homepage head.
+
+## Waiting on Matthew
+- Nothing right now.
+
+## Notes for the next tool
+- The existing local main checkout and unrelated changes were left untouched. Do not add the tag to historical source or unrelated pages.
