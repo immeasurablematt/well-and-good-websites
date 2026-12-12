@@ -251,6 +251,8 @@ def build():
         if name in local_areas:
             schema['areaServed'] = [local_areas[name]]
         metadata += '<script type="application/ld+json">' + json.dumps(schema) + '</script><script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>'
+        if name == 'index.html':
+            metadata += '<meta name="business-profile-verification" content="EpHOdU5CvtwZVHgPCVQ4QxkLHMya0QC1ld-bwIdq7Pk">'
         html = html.replace('</head>', metadata + '</head>')
         if name in {'thank-you/index.html', '404.html'}:
             html = html.replace('index,follow', 'noindex,follow')
