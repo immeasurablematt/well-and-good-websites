@@ -1,6 +1,7 @@
 // Build only the private owner dashboard, never the public website.
 import {readFile,writeFile,mkdir,copyFile,rename,readdir} from 'node:fs/promises';
 import {resolve} from 'node:path';
+import {existsSync} from 'node:fs';
 import {homedir} from 'node:os';
 import {fileURLToPath} from 'node:url';
 import {spawnSync} from 'node:child_process';
@@ -17,7 +18,8 @@ await writeFile(resolve(project,'src/data.json'),JSON.stringify(data,null,2)+'\n
 for(const name of ['DashboardContent.jsx','performance.css','metrics.mjs'])await copyFile(resolve(root,'reporting/performance',name),resolve(project,'src/content/dashboard',name));
 const base=resolve(homedir(),'.codex/plugins/cache/openai-curated-remote/data-analytics');
 const version=(await readdir(base)).sort((a,b)=>b.localeCompare(a,undefined,{numeric:true}))[0];
-const cli=resolve(base,version,'scripts/data-app.mjs');
+const htmlCli=resolve(base,version,'output_formats/html/scripts/data-app.mjs');
+const cli=existsSync(htmlCli)?htmlCli:resolve(base,version,'scripts/data-app.mjs');
 for(const args of [['build','--project-dir',project,'--separate-data'],['export-offline','--project-dir',project,'--output',resolve(project,'.data-app-offline/exports/dashboard.html')]]){
  const result=spawnSync(process.execPath,[cli,...args],{encoding:'utf8'});
  if(result.status!==0)throw Error(result.stderr||result.stdout);
