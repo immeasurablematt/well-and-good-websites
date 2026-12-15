@@ -228,6 +228,16 @@ pages['thank-you/index.html'] = page('Thank you', 'Thank you for contacting Well
 pages['404.html'] = page('Page not found', 'Find websites, growth marketing, and AI automation services from Well and Good Growth.', '<section class="service-hero container bridge-up"><div class="bu-copy"><h1>Page not found.</h1><p class="hero-description">The page you’re looking for may have moved. Explore websites, growth marketing, or AI automation from the menu, or head back to the homepage.</p><a class="button" href="/">Back to home <span aria-hidden="true">↗</span></a></div><div class="bu-stage">' + showpieces.BRIDGE_UP + '</div></section>')
 
 
+pages['reporting/index.html'] = page(
+    'Website Portfolio AI Reporting',
+    'How Well and Good Growth measures clicks and impressions from Google AI search results for managed websites.',
+    (ROOT / 'content/reporting.html').read_text())
+pages['reporting/privacy/index.html'] = page(
+    'Reporting privacy policy',
+    'How Website Portfolio AI Reporting reads, uses and stores Google Search Console data, and how to request deletion.',
+    (ROOT / 'content/reporting-privacy.html').read_text())
+
+
 def build():
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
@@ -254,7 +264,7 @@ def build():
         if name == 'index.html':
             metadata += '<meta name="business-profile-verification" content="EpHOdU5CvtwZVHgPCVQ4QxkLHMya0QC1ld-bwIdq7Pk">'
         html = html.replace('</head>', metadata + '</head>')
-        if name in {'thank-you/index.html', '404.html'}:
+        if name in {'thank-you/index.html', '404.html'} or name.startswith('reporting/'):
             html = html.replace('index,follow', 'noindex,follow')
         else:
             urls.append(url)
